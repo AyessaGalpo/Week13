@@ -1,0 +1,83 @@
+:root {
+  --bs-primary: #b11e1e; 
+  --bs-primary-rgb: 177, 30, 30;
+}
+
+body {
+  background: #000000; 
+  font-family: Arial, sans-serif;
+  color: #ffffff; /* all text white */
+}
+
+.navbar {
+  background: linear-gradient(135deg, #b11e1e, #000000) !important;
+  color: #ffffff;
+}
+
+.product-card {
+  border-radius: 18px;
+  border: none;
+  background: #111111;
+  color: #ffffff;
+}
+
+.feedback-card {
+  border-radius: 14px;
+  border: 1px solid #b11e1e;
+  background: #000000;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.feedback-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(177, 30, 30, 0.5);
+}
+
+.btn-primary {
+  background-color: #b11e1e;
+  border: none;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.modal-content {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #b11e1e;
+  border-radius: 12px;
+}
+
+.modal-header {
+  background-color: #b11e1e;
+  color: #ffffff;
+  border-bottom: none;
+}
+
+.modal-body input,
+.modal-body textarea {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid #b11e1e;
+}
+.modal-body input::placeholder,
+.modal-body textarea::placeholder {
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+.modal-footer .btn-secondary {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #b11e1e;
+}
+
+.modal-footer .btn-primary {
+  background-color: #b11e1e;
+  color: #ffffff;
+  border: none;
+}
